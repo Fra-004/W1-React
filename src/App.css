@@ -1,0 +1,16 @@
+
+.heigthimg{
+  height: 100%;
+  overflow: hidden;
+}
+
+.hcontainer{
+  height: 400px;
+}
+.card{
+  height: 550px;
+}
+
+.prezzo{
+  color: rgb(14, 14, 68);
+}
