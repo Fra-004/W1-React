@@ -1,10 +1,10 @@
 
 import './App.css'
 import { useState } from 'react'
-import Navbar from '../components/barraRicerca'
+import Navbar from './components/barraRicerca.jsx'
 import fantasy from './data/fantasy.json'
-import CardLibro from '../components/cardLibro.jsx'
-import Benvenuto from '../components/benvenuto.jsx'
+import CardLibro from './components/cardLibro.jsx'
+import Benvenuto from './components/benvenuto.jsx'
 
 function App() {
   const [libri, setLibri] = useState(fantasy)
